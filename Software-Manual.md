@@ -8,7 +8,7 @@ For the best results, you should have a directory structure similar to the follo
 
 ## Client environment
 
-Ensure you have node: `node --version` should return at least 10, preferably 12. If you don't have node, you can [download it](https://nodejs.org/en/).
+Ensure you have node: `node --version` should return at least 10. If you don't have node, you can [download it](https://nodejs.org/en/).
 
 Then: 
 ```
@@ -35,8 +35,8 @@ Ensure you have `lsyncd`. If you don't have it, you can install it with `apt` or
 Create a virtualenv in the server project and activate it:
 ```
 cd /path/to/server
-python -m venv /path/to/venv
-source /path/to/venv/bin/activate
+python -m venv venv
+source venv/bin/activate
 ```
 **Aside: Every time you work on the server project you should run the `source` command.**
 

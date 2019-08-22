@@ -37,6 +37,7 @@ Create a virtualenv in the server project and activate it:
 cd /path/to/server
 python -m venv venv
 source venv/bin/activate
+pip install -r requirements.txt
 ```
 **Aside: Every time you work on the server project you should run the `source` command.**
 
